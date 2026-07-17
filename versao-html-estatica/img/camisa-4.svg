@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 420">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f2f1ed"/><stop offset="1" stop-color="#e7e5df"/>
+    </linearGradient>
+    <clipPath id="shirt">
+      <path d="M148 84 L182 66 Q200 88 218 66 L252 84 L322 138 L288 184 L262 158 L262 356 Q200 372 138 356 L138 158 L112 184 L78 138 Z"/>
+    </clipPath>
+  </defs>
+  <rect width="400" height="420" fill="url(#bg)"/>
+  <line x1="30" y1="40" x2="370" y2="40" stroke="#d8d6cf" stroke-width="2"/>
+  <path d="M200 40 L200 56" stroke="#b5a289" stroke-width="4" stroke-linecap="round"/>
+  <ellipse cx="200" cy="380" rx="120" ry="14" fill="#00000010"/>
+  <g clip-path="url(#shirt)">
+    <rect x="60" y="50" width="280" height="330" fill="#0f6b3c"/>
+    <path d="M78 138 L112 184 L128 170 L96 124 Z" fill="#f4f3ef"/>
+    <path d="M322 138 L288 184 L272 170 L304 124 Z" fill="#f4f3ef"/>
+  </g>
+  <path d="M148 84 L182 66 Q200 88 218 66 L252 84 L322 138 L288 184 L262 158 L262 356 Q200 372 138 356 L138 158 L112 184 L78 138 Z" fill="none" stroke="#00000022" stroke-width="2"/>
+  <path d="M182 66 Q200 88 218 66" fill="none" stroke="#f4f3ef" stroke-width="6" stroke-linecap="round"/>
+  <circle cx="238" cy="128" r="15" fill="none" stroke="#f4f3ef" stroke-width="3"/>
+  <text x="200" y="408" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" fill="#9a978f">adicione a foto real: img/camisa-4.jpg</text>
+</svg>

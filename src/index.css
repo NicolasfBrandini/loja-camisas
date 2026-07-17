@@ -1,0 +1,171 @@
+@import "tailwindcss";
+
+/* ============================================================
+   Design tokens (Tailwind v4)
+   ============================================================ */
+@theme {
+  --font-display: "Barlow Condensed", sans-serif;
+  --font-body: "Instrument Sans", sans-serif;
+
+  --color-paper: #f6f5f1;
+  --color-ink: #121212;
+  --color-inksoft: #4b4a47;
+  --color-line: #e6e4de;
+  --color-crimson: #d90429;
+  --color-crimsondark: #a3031f;
+  --color-whats: #1faa53;
+  --color-whatsdark: #158a41;
+  --color-gold: #f5b301;
+
+  --shadow-card: 0 2px 10px rgb(18 18 18 / 0.06);
+  --shadow-float: 0 10px 30px rgb(18 18 18 / 0.1);
+  --shadow-pop: 0 24px 60px rgb(18 18 18 / 0.16);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-body);
+  background: var(--color-paper);
+  color: var(--color-ink);
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+/* ============================================================
+   Peças que ficam mais limpas em CSS puro
+   ============================================================ */
+
+/* Título de seção com barra vermelha inclinada */
+.section-title::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0.12em;
+  bottom: 0.12em;
+  width: 5px;
+  background: var(--color-crimson);
+  transform: skewX(-12deg);
+}
+
+/* Faixa diagonal decorativa do hero */
+.hero-stripe {
+  background: linear-gradient(
+    115deg,
+    transparent 0 12%,
+    rgb(18 18 18 / 0.045) 12% 26%,
+    transparent 26% 38%,
+    rgb(217 4 41 / 0.05) 38% 52%,
+    transparent 52% 64%,
+    rgb(18 18 18 / 0.045) 64% 78%,
+    transparent 78%
+  );
+  transform: skewX(-8deg);
+}
+
+/* Selo de produto com corte diagonal */
+.badge-clip {
+  clip-path: polygon(0 0, 100% 0, calc(100% - 10px) 100%, 0 100%);
+}
+
+/* Número vazado dos diferenciais */
+.num-stroke {
+  color: transparent;
+  -webkit-text-stroke: 1.5px var(--color-crimson);
+}
+
+/* Fundo da seção escura de diferenciais */
+.dark-section {
+  background:
+    linear-gradient(
+      115deg,
+      transparent 0 55%,
+      rgb(255 255 255 / 0.03) 55% 70%,
+      transparent 70% 82%,
+      rgb(217 4 41 / 0.1) 82%
+    ),
+    var(--color-ink);
+}
+
+/* Fundo listrado do CTA final */
+.cta-bg {
+  background:
+    linear-gradient(100deg, rgb(0 0 0 / 0.35) 0 40%, transparent 75%),
+    repeating-linear-gradient(
+      115deg,
+      var(--color-crimson) 0 90px,
+      var(--color-crimsondark) 90px 180px
+    );
+}
+
+/* Fundo do card "ver catálogo" */
+.more-card-bg {
+  background:
+    radial-gradient(120% 120% at 100% 0%, rgb(217 4 41 / 0.28), transparent 55%),
+    var(--color-ink);
+}
+
+/* FAQ: ícone +/− animado */
+.faq-icon::before,
+.faq-icon::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  margin: auto;
+  background: var(--color-crimson);
+  border-radius: 2px;
+  transition: transform 0.25s ease;
+}
+.faq-icon::before {
+  width: 14px;
+  height: 2.5px;
+}
+.faq-icon::after {
+  width: 2.5px;
+  height: 14px;
+}
+details[open] .faq-icon::after {
+  transform: rotate(90deg);
+}
+details summary::-webkit-details-marker {
+  display: none;
+}
+
+/* Botão flutuante com pulso */
+.whats-pulse {
+  animation: pulse 2.4s infinite;
+}
+@keyframes pulse {
+  0% {
+    box-shadow: 0 10px 28px rgb(31 170 83 / 0.5), 0 0 0 0 rgb(31 170 83 / 0.45);
+  }
+  70% {
+    box-shadow: 0 10px 28px rgb(31 170 83 / 0.5), 0 0 0 18px rgb(31 170 83 / 0);
+  }
+  100% {
+    box-shadow: 0 10px 28px rgb(31 170 83 / 0.5), 0 0 0 0 rgb(31 170 83 / 0);
+  }
+}
+
+/* Animações de entrada (scroll reveal) */
+.reveal {
+  opacity: 0;
+  transform: translateY(24px);
+  transition: opacity 0.7s ease, transform 0.7s ease;
+}
+.reveal.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+.d-1 { transition-delay: 0.1s; }
+.d-2 { transition-delay: 0.2s; }
+.d-3 { transition-delay: 0.3s; }
+.d-4 { transition-delay: 0.4s; }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .reveal { opacity: 1; transform: none; transition: none; }
+  .whats-pulse { animation: none; }
+}

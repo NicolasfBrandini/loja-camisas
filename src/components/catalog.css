@@ -1,0 +1,246 @@
+/* ============================================================
+   Catálogo para impressão — papel A4 vertical.
+   Na tela, as folhas aparecem centralizadas com sombra;
+   na impressão/PDF, cada .sheet vira uma página A4 exata.
+   ============================================================ */
+
+@page {
+  size: A4 portrait;
+  margin: 0;
+}
+
+.catalog {
+  background: #e9e7e2;
+  min-height: 100vh;
+  padding: 5.5rem 0.75rem 2rem;
+  font-family: var(--font-body);
+  color: var(--color-ink);
+}
+
+.catalog-toolbar {
+  position: fixed;
+  inset: 0 0 auto 0;
+  z-index: 50;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.8rem 1.25rem;
+  background: rgba(255, 255, 255, 0.92);
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid var(--color-line);
+}
+
+.sheet {
+  width: 210mm;
+  min-height: 297mm;
+  max-width: 100%;
+  margin: 0 auto 1.5rem;
+  background: #fff;
+  padding: 13mm 13mm 20mm;
+  position: relative;
+  box-shadow: 0 12px 32px rgb(0 0 0 / 0.16);
+  display: flex;
+  flex-direction: column;
+  break-inside: avoid;
+}
+
+/* ---------- Capa ---------- */
+.cover {
+  justify-content: space-between;
+  background:
+    linear-gradient(155deg, transparent 0 58%, rgb(217 4 41 / 0.06) 58% 72%, transparent 72% 84%, rgb(18 18 18 / 0.05) 84%),
+    #fff;
+}
+.cover-top { border-top: 5px solid var(--color-crimson); padding-top: 10mm; }
+.cover-kicker {
+  font-family: var(--font-display);
+  font-style: italic;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.2em;
+  color: var(--color-crimson);
+  font-size: 11pt;
+}
+.cover-title {
+  font-family: var(--font-display);
+  font-style: italic;
+  font-weight: 800;
+  text-transform: uppercase;
+  line-height: 0.98;
+  font-size: 42pt;
+  margin: 4mm 0 6mm;
+}
+.cover-sub { font-size: 12pt; color: var(--color-inksoft); max-width: 120mm; }
+
+.cover-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 6mm;
+  margin: 10mm 0;
+}
+.cover-grid img {
+  width: 100%;
+  aspect-ratio: 1;
+  object-fit: cover;
+  border-radius: 4mm;
+  border: 1px solid var(--color-line);
+}
+
+.cover-contact {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 6mm;
+  border-top: 1px solid var(--color-line);
+  padding-top: 6mm;
+  font-size: 10.5pt;
+}
+.cover-contact strong { font-size: 12pt; }
+
+/* ---------- Páginas de produtos ---------- */
+.sheet-team {
+  font-family: var(--font-display);
+  font-style: italic;
+  font-weight: 700;
+  text-transform: uppercase;
+  font-size: 17pt;
+  border-left: 4px solid var(--color-crimson);
+  padding-left: 4mm;
+  margin-bottom: 7mm;
+}
+
+.cat-product {
+  display: grid;
+  grid-template-columns: 88mm 1fr;
+  gap: 7mm;
+  align-items: start;
+  break-inside: avoid;
+  page-break-inside: avoid;
+  padding: 6mm 0;
+}
+.cat-product + .cat-product { border-top: 1px solid var(--color-line); }
+
+.cat-product-main {
+  width: 100%;
+  aspect-ratio: 1;
+  object-fit: cover;
+  border-radius: 4mm;
+  border: 1px solid var(--color-line);
+  background: #efeeea;
+}
+
+.cat-product-info h3 {
+  font-family: var(--font-display);
+  font-style: italic;
+  font-weight: 700;
+  text-transform: uppercase;
+  font-size: 16pt;
+  line-height: 1.05;
+  margin-bottom: 2mm;
+}
+
+.cat-meta {
+  display: inline-block;
+  font-size: 9pt;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--color-inksoft);
+  border: 1px solid var(--color-line);
+  border-radius: 99px;
+  padding: 1mm 3.5mm;
+  margin-bottom: 4mm;
+}
+.cat-real {
+  display: inline-block;
+  font-size: 9pt;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--color-crimsondark);
+  background: #fdeaea;
+  border-radius: 99px;
+  padding: 1mm 3.5mm;
+  margin: 0 0 4mm 2mm;
+}
+
+.cat-thumbs {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 3mm;
+  margin-bottom: 4mm;
+}
+.cat-thumbs img {
+  width: 100%;
+  aspect-ratio: 1;
+  object-fit: cover;
+  border-radius: 2.5mm;
+  border: 1px solid var(--color-line);
+}
+
+.cat-consulta { font-size: 10.5pt; color: var(--color-ink); font-weight: 600; }
+.cat-contato { font-size: 9.5pt; color: var(--color-inksoft); margin-top: 2mm; }
+
+.sheet-footer {
+  position: absolute;
+  left: 13mm;
+  right: 13mm;
+  bottom: 8mm;
+  display: flex;
+  justify-content: space-between;
+  font-size: 8.5pt;
+  color: var(--color-inksoft);
+  border-top: 1px solid var(--color-line);
+  padding-top: 2.5mm;
+}
+
+/* ---------- Tela pequena (visualização no celular) ----------
+   Restrito a `screen`: no papel, a largura A4 (~794px) também
+   casaria com max-width e quebraria o layout de impressão. */
+@media screen and (max-width: 840px) {
+  .sheet {
+    width: 100%;
+    min-height: auto;
+    padding: 6mm 5mm 16mm;
+  }
+  .cover-title { font-size: 13vw; }
+  .cat-product { grid-template-columns: 1fr; }
+}
+
+/* ---------- Impressão ---------- */
+@media print {
+  .no-print { display: none !important; }
+
+  .catalog {
+    background: #fff;
+    padding: 0;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  .sheet {
+    width: 210mm;
+    height: 296mm;
+    min-height: 0;
+    margin: 0;
+    box-shadow: none;
+    overflow: hidden;
+    break-after: page;
+    page-break-after: always;
+  }
+  .sheet:last-child {
+    break-after: auto;
+    page-break-after: auto;
+  }
+
+  .cat-product {
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+
+  * {
+    animation: none !important;
+    transition: none !important;
+  }
+}
