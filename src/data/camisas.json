@@ -1,0 +1,590 @@
+[
+  {
+    "id": "athletico-branca",
+    "nome": "Camisa Athletico Branca",
+    "imagens": [
+      "/img/athletico-branca/09.webp",
+      "/img/athletico-branca/01.webp",
+      "/img/athletico-branca/02.webp",
+      "/img/athletico-branca/03.webp",
+      "/img/athletico-branca/04.webp",
+      "/img/athletico-branca/05.webp",
+      "/img/athletico-branca/06.webp",
+      "/img/athletico-branca/07.webp",
+      "/img/athletico-branca/08.webp"
+    ],
+    "alt": "Camisa branca do Athletico com detalhes vermelhos e pretos",
+    "selo": "Novidade",
+    "descricao": "Camisa branca do Athletico. Consulte tamanhos e disponibilidade pelo WhatsApp.",
+    "tamanhos": [
+      "P",
+      "M",
+      "G",
+      "GG"
+    ],
+    "disponivel": true,
+    "destaque": false
+  },
+  {
+    "id": "athletico-vermelha-2025",
+    "nome": "Camisa Athletico Vermelha 2025",
+    "imagens": [
+      "/img/athletico-vermelha-2025/02.webp",
+      "/img/athletico-vermelha-2025/01.webp",
+      "/img/athletico-vermelha-2025/03.webp",
+      "/img/athletico-vermelha-2025/04.webp",
+      "/img/athletico-vermelha-2025/05.webp",
+      "/img/athletico-vermelha-2025/06.webp",
+      "/img/athletico-vermelha-2025/07.webp",
+      "/img/athletico-vermelha-2025/08.webp"
+    ],
+    "alt": "Camisa vermelha do Athletico modelo 2025",
+    "selo": "Novidade",
+    "descricao": "Camisa vermelha do Athletico, modelo 2025. Consulte tamanhos e disponibilidade pelo WhatsApp.",
+    "tamanhos": [
+      "P",
+      "M",
+      "G",
+      "GG"
+    ],
+    "disponivel": true,
+    "destaque": false
+  },
+  {
+    "id": "athletico-vermelha-2026",
+    "nome": "Camisa Athletico Rubro-Negra 2026",
+    "imagens": [
+      "/img/athletico-vermelha-2026/09.webp",
+      "/img/athletico-vermelha-2026/01.webp",
+      "/img/athletico-vermelha-2026/02.webp",
+      "/img/athletico-vermelha-2026/03.webp",
+      "/img/athletico-vermelha-2026/04.webp",
+      "/img/athletico-vermelha-2026/05.webp",
+      "/img/athletico-vermelha-2026/06.webp",
+      "/img/athletico-vermelha-2026/07.webp",
+      "/img/athletico-vermelha-2026/08.webp"
+    ],
+    "alt": "Camisa rubro-negra do Athletico com faixas diagonais, modelo 2026",
+    "selo": "Novidade",
+    "descricao": "Camisa rubro-negra do Athletico, modelo 2026. Consulte tamanhos e disponibilidade pelo WhatsApp.",
+    "tamanhos": [
+      "P",
+      "M",
+      "G",
+      "GG"
+    ],
+    "disponivel": true,
+    "destaque": true,
+    "legendaDestaque": "Athletico 2026"
+  },
+  {
+    "id": "corinthians-branca-2026",
+    "nome": "Camisa Corinthians Branca 2026",
+    "imagens": [
+      "/img/corinthians-branca-2026/10.webp",
+      "/img/corinthians-branca-2026/01.webp",
+      "/img/corinthians-branca-2026/02.webp",
+      "/img/corinthians-branca-2026/03.webp",
+      "/img/corinthians-branca-2026/04.webp",
+      "/img/corinthians-branca-2026/05.webp",
+      "/img/corinthians-branca-2026/06.webp",
+      "/img/corinthians-branca-2026/07.webp",
+      "/img/corinthians-branca-2026/08.webp",
+      "/img/corinthians-branca-2026/09.webp"
+    ],
+    "alt": "Camisa branca do Corinthians modelo 2026",
+    "selo": "Novidade",
+    "descricao": "Camisa branca do Corinthians, modelo 2026. Consulte tamanhos e disponibilidade pelo WhatsApp.",
+    "tamanhos": [
+      "P",
+      "M",
+      "G",
+      "GG"
+    ],
+    "disponivel": true,
+    "destaque": true,
+    "legendaDestaque": "Corinthians 2026"
+  },
+  {
+    "id": "corinthians-preta-2026",
+    "nome": "Camisa Corinthians Preta 2026",
+    "imagens": [
+      "/img/corinthians-preta-2026/09.webp",
+      "/img/corinthians-preta-2026/01.webp",
+      "/img/corinthians-preta-2026/02.webp",
+      "/img/corinthians-preta-2026/03.webp",
+      "/img/corinthians-preta-2026/04.webp",
+      "/img/corinthians-preta-2026/05.webp",
+      "/img/corinthians-preta-2026/06.webp",
+      "/img/corinthians-preta-2026/07.webp",
+      "/img/corinthians-preta-2026/08.webp"
+    ],
+    "alt": "Camisa preta do Corinthians com listras brancas, modelo 2026",
+    "selo": "Novidade",
+    "descricao": "Camisa preta do Corinthians, modelo 2026. Consulte tamanhos e disponibilidade pelo WhatsApp.",
+    "tamanhos": [
+      "P",
+      "M",
+      "G",
+      "GG"
+    ],
+    "disponivel": true,
+    "destaque": false
+  },
+  {
+    "id": "coritiba-2026",
+    "nome": "Camisa Coritiba Branca 2026",
+    "imagens": [
+      "/img/coritiba-2026/01.webp",
+      "/img/coritiba-2026/02.webp",
+      "/img/coritiba-2026/03.webp",
+      "/img/coritiba-2026/04.webp",
+      "/img/coritiba-2026/05.webp",
+      "/img/coritiba-2026/06.webp",
+      "/img/coritiba-2026/07.webp",
+      "/img/coritiba-2026/08.webp"
+    ],
+    "alt": "Camisa branca do Coritiba com faixa horizontal verde, modelo 2026",
+    "selo": "Novidade",
+    "descricao": "Camisa branca do Coritiba, modelo 2026. Consulte tamanhos e disponibilidade pelo WhatsApp.",
+    "tamanhos": [
+      "P",
+      "M",
+      "G",
+      "GG"
+    ],
+    "disponivel": true,
+    "destaque": false
+  },
+  {
+    "id": "flamengo-branca-2026",
+    "nome": "Camisa Flamengo Branca 2026",
+    "imagens": [
+      "/img/flamengo-branca-2026/11.webp",
+      "/img/flamengo-branca-2026/01.webp",
+      "/img/flamengo-branca-2026/02.webp",
+      "/img/flamengo-branca-2026/03.webp",
+      "/img/flamengo-branca-2026/04.webp",
+      "/img/flamengo-branca-2026/05.webp",
+      "/img/flamengo-branca-2026/06.webp",
+      "/img/flamengo-branca-2026/07.webp",
+      "/img/flamengo-branca-2026/08.webp",
+      "/img/flamengo-branca-2026/09.webp",
+      "/img/flamengo-branca-2026/10.webp"
+    ],
+    "alt": "Camisa branca do Flamengo com detalhes vermelhos, modelo 2026",
+    "selo": "Novidade",
+    "descricao": "Camisa branca do Flamengo, modelo 2026. Consulte tamanhos e disponibilidade pelo WhatsApp.",
+    "tamanhos": [
+      "P",
+      "M",
+      "G",
+      "GG"
+    ],
+    "disponivel": true,
+    "destaque": false
+  },
+  {
+    "id": "flamengo-vermelha-2026",
+    "nome": "Camisa Flamengo Rubro-Negra 2026",
+    "imagens": [
+      "/img/flamengo-vermelha-2026/01.webp",
+      "/img/flamengo-vermelha-2026/02.webp",
+      "/img/flamengo-vermelha-2026/03.webp",
+      "/img/flamengo-vermelha-2026/04.webp",
+      "/img/flamengo-vermelha-2026/05.webp",
+      "/img/flamengo-vermelha-2026/06.webp",
+      "/img/flamengo-vermelha-2026/07.webp",
+      "/img/flamengo-vermelha-2026/08.webp",
+      "/img/flamengo-vermelha-2026/09.webp",
+      "/img/flamengo-vermelha-2026/10.webp"
+    ],
+    "alt": "Camisa rubro-negra do Flamengo com listras horizontais, modelo 2026",
+    "selo": "Novidade",
+    "descricao": "Camisa rubro-negra do Flamengo, modelo 2026. Consulte tamanhos e disponibilidade pelo WhatsApp.",
+    "tamanhos": [
+      "P",
+      "M",
+      "G",
+      "GG"
+    ],
+    "disponivel": true,
+    "destaque": true,
+    "legendaDestaque": "Flamengo 2026"
+  },
+  {
+    "id": "palmeiras-branca-2026",
+    "nome": "Camisa Palmeiras Branca 2026",
+    "imagens": [
+      "/img/palmeiras-branca-2026/01.webp",
+      "/img/palmeiras-branca-2026/02.webp",
+      "/img/palmeiras-branca-2026/03.webp",
+      "/img/palmeiras-branca-2026/04.webp",
+      "/img/palmeiras-branca-2026/05.webp",
+      "/img/palmeiras-branca-2026/06.webp",
+      "/img/palmeiras-branca-2026/07.webp",
+      "/img/palmeiras-branca-2026/08.webp",
+      "/img/palmeiras-branca-2026/09.webp"
+    ],
+    "alt": "Camisa branca do Palmeiras com detalhes verdes e vermelhos, modelo 2026",
+    "selo": "Novidade",
+    "descricao": "Camisa branca do Palmeiras, modelo 2026. Consulte tamanhos e disponibilidade pelo WhatsApp.",
+    "tamanhos": [
+      "P",
+      "M",
+      "G",
+      "GG"
+    ],
+    "disponivel": true,
+    "destaque": false
+  },
+  {
+    "id": "palmeiras-verde-2026",
+    "nome": "Camisa Palmeiras Verde 2026",
+    "imagens": [
+      "/img/palmeiras-verde-2026/01.webp",
+      "/img/palmeiras-verde-2026/02.webp",
+      "/img/palmeiras-verde-2026/03.webp",
+      "/img/palmeiras-verde-2026/04.webp",
+      "/img/palmeiras-verde-2026/05.webp",
+      "/img/palmeiras-verde-2026/06.webp",
+      "/img/palmeiras-verde-2026/07.webp",
+      "/img/palmeiras-verde-2026/08.webp"
+    ],
+    "alt": "Camisa verde do Palmeiras com detalhes vermelhos, modelo 2026",
+    "selo": "Novidade",
+    "descricao": "Camisa verde do Palmeiras, modelo 2026. Consulte tamanhos e disponibilidade pelo WhatsApp.",
+    "tamanhos": [
+      "P",
+      "M",
+      "G",
+      "GG"
+    ],
+    "disponivel": true,
+    "destaque": false
+  },
+  {
+    "id": "gremio-2026",
+    "nome": "Camisa Gremio 2026",
+    "imagens": [
+      "/img/gremio-2026/gremio.png",
+      "/img/gremio-2026/gremio-1.png",
+      "/img/gremio-2026/gremio-2.png",
+      "/img/gremio-2026/gremio-3.png",
+      "/img/gremio-2026/gremio-4.png",
+      "/img/gremio-2026/gremio-5.png",
+      "/img/gremio-2026/gremio-6.png",
+      "/img/gremio-2026/gremio-7.png",
+      "/img/gremio-2026/gremio-8.png",
+      "/img/gremio-2026/gremio-9.png"
+    ],
+    "alt": "Camisa do Grêmio com detalhes em azul e preto, modelo 2026",
+    "selo": "Novidade",
+    "descricao": "Camisa do Grêmio, modelo 2026. Consulte tamanhos e disponibilidade pelo WhatsApp.",
+    "tamanhos": [
+      "P",
+      "M",
+      "G",
+      "GG"
+    ],
+    "disponivel": true,
+    "destaque": false
+  },
+  {
+    "id": "internacional-2026",
+    "nome": "Camisa Internacional 2026",
+    "imagens": [
+      "/img/internacional-2026/small(9).jpg",
+      "/img/internacional-2026/small.jpg",
+      "/img/internacional-2026/small(1).jpg",
+      "/img/internacional-2026/small(2).jpg",
+      "/img/internacional-2026/small(3).jpg",
+      "/img/internacional-2026/small(4).jpg",
+      "/img/internacional-2026/small(5).jpg",
+      "/img/internacional-2026/small(6).jpg",
+      "/img/internacional-2026/small(7).jpg",
+      "/img/internacional-2026/small(8).jpg"
+    ],
+    "alt": "Camisa do Internacional com detalhes em vermelho e branco, modelo 2026",
+    "selo": "Novidade",
+    "descricao": "Camisa do Internacional, modelo 2026. Consulte tamanhos e disponibilidade pelo WhatsApp.",
+    "tamanhos": [
+      "P",
+      "M",
+      "G",
+      "GG"
+    ],
+    "disponivel": true,
+    "destaque": false
+  },
+  {
+    "id": "sao-paulo-2026",
+    "nome": "Camisa São Paulo 2026",
+    "imagens": [
+      "/img/sao-paulo-2026/small.png",
+      "/img/sao-paulo-2026/small(1).png",
+      "/img/sao-paulo-2026/small(2).png",
+      "/img/sao-paulo-2026/small(3).png",
+      "/img/sao-paulo-2026/small(4).png",
+      "/img/sao-paulo-2026/small(5).png",
+      "/img/sao-paulo-2026/small(6).png",
+      "/img/sao-paulo-2026/small(7).png",
+      "/img/sao-paulo-2026/small(8).png",
+      "/img/sao-paulo-2026/small(9).png",
+      "/img/sao-paulo-2026/small(10).png",
+      "/img/sao-paulo-2026/small(11).png",
+      "/img/sao-paulo-2026/small(12).png",
+      "/img/sao-paulo-2026/small(13).png"
+    ],
+    "alt": "Camisa do São Paulo com detalhes em vermelho e branco, modelo 2026",
+    "selo": "Novidade",
+    "descricao": "Camisa do São Paulo, modelo 2026. Consulte tamanhos e disponibilidade pelo WhatsApp.",
+    "tamanhos": [
+      "P",
+      "M",
+      "G",
+      "GG"
+    ],
+    "disponivel": true,
+    "destaque": false
+  },
+  {
+    "id": "arsenal-26-27",
+    "nome": "Camisa Arsenal Vermelha 2026/27",
+    "imagens": [
+      "/img/Arsenal-26-27/small(8).jpg",
+      "/img/Arsenal-26-27/small(5).jpg",
+      "/img/Arsenal-26-27/small(1).jpg",
+      "/img/Arsenal-26-27/small(2).jpg",
+      "/img/Arsenal-26-27/small(3).jpg",
+      "/img/Arsenal-26-27/small(4).jpg",
+      "/img/Arsenal-26-27/small(6).jpg",
+      "/img/Arsenal-26-27/small(7).jpg",
+      "/img/Arsenal-26-27/small.jpg"
+    ],
+    "alt": "Camisa vermelha e branca do Arsenal, modelo 2026/27",
+    "selo": "Novidade",
+    "descricao": "Camisa do Arsenal vermelha e branca, modelo 2026/27. Consulte tamanhos e disponibilidade pelo WhatsApp.",
+    "tamanhos": [
+      "P",
+      "M",
+      "G",
+      "GG"
+    ],
+    "disponivel": true,
+    "destaque": false
+  },
+  {
+    "id": "barcelona-26-27",
+    "nome": "Camisa Barcelona 2026/27",
+    "imagens": [
+      "/img/Barcelona-26-27/small(9).jpg",
+      "/img/Barcelona-26-27/small(8).jpg",
+      "/img/Barcelona-26-27/small(6).jpg",
+      "/img/Barcelona-26-27/small(1).jpg",
+      "/img/Barcelona-26-27/small(2).jpg",
+      "/img/Barcelona-26-27/small(3).jpg",
+      "/img/Barcelona-26-27/small(4).jpg",
+      "/img/Barcelona-26-27/small(5).jpg",
+      "/img/Barcelona-26-27/small(7).jpg",
+      "/img/Barcelona-26-27/small.jpg"
+    ],
+    "alt": "Camisa azul e grená do Barcelona, modelo 2026/27",
+    "selo": "Novidade",
+    "descricao": "Camisa do Barcelona azul e grená, modelo 2026/27. Consulte tamanhos e disponibilidade pelo WhatsApp.",
+    "tamanhos": [
+      "P",
+      "M",
+      "G",
+      "GG"
+    ],
+    "disponivel": true,
+    "destaque": false
+  },
+  {
+    "id": "chelsea-preta-26-27",
+    "nome": "Camisa Chelsea Preta 2026/27",
+    "imagens": [
+      "/img/Chelsea-26-27/small(9).jpg",
+      "/img/Chelsea-26-27/small(6).jpg",
+      "/img/Chelsea-26-27/small(1).jpg",
+      "/img/Chelsea-26-27/small(2).jpg",
+      "/img/Chelsea-26-27/small(3).jpg",
+      "/img/Chelsea-26-27/small(4).jpg",
+      "/img/Chelsea-26-27/small(5).jpg",
+      "/img/Chelsea-26-27/small(7).jpg",
+      "/img/Chelsea-26-27/small(8).jpg",
+      "/img/Chelsea-26-27/small.jpg"
+    ],
+    "alt": "Camisa preta do Chelsea com detalhes amarelos, modelo 2026/27",
+    "selo": "Novidade",
+    "descricao": "Camisa preta do Chelsea com detalhes amarelos, modelo 2026/27. Consulte tamanhos e disponibilidade pelo WhatsApp.",
+    "tamanhos": [
+      "P",
+      "M",
+      "G",
+      "GG"
+    ],
+    "disponivel": true,
+    "destaque": false
+  },
+  {
+    "id": "chelsea-azul-26-27",
+    "nome": "Camisa Chelsea Azul 2026/27",
+    "imagens": [
+      "/img/Chelsea-Azul-26-27/small(9).jpg",
+      "/img/Chelsea-Azul-26-27/small(6).jpg",
+      "/img/Chelsea-Azul-26-27/small(1).jpg",
+      "/img/Chelsea-Azul-26-27/small(2).jpg",
+      "/img/Chelsea-Azul-26-27/small(3).jpg",
+      "/img/Chelsea-Azul-26-27/small(4).jpg",
+      "/img/Chelsea-Azul-26-27/small(5).jpg",
+      "/img/Chelsea-Azul-26-27/small(7).jpg",
+      "/img/Chelsea-Azul-26-27/small(8).jpg",
+      "/img/Chelsea-Azul-26-27/small.jpg"
+    ],
+    "alt": "Camisa azul do Chelsea com detalhes amarelos, modelo 2026/27",
+    "selo": "Novidade",
+    "descricao": "Camisa azul do Chelsea com detalhes amarelos, modelo 2026/27. Consulte tamanhos e disponibilidade pelo WhatsApp.",
+    "tamanhos": [
+      "P",
+      "M",
+      "G",
+      "GG"
+    ],
+    "disponivel": true,
+    "destaque": false
+  },
+  {
+    "id": "espanha-copa-2026",
+    "nome": "Camisa Espanha Copa 2026",
+    "imagens": [
+      "/img/Espanha-copa-26/small.jpg",
+      "/img/Espanha-copa-26/small(1).jpg",
+      "/img/Espanha-copa-26/small(2).jpg",
+      "/img/Espanha-copa-26/small(3).jpg",
+      "/img/Espanha-copa-26/small(4).jpg",
+      "/img/Espanha-copa-26/small(5).jpg",
+      "/img/Espanha-copa-26/small(6).jpg",
+      "/img/Espanha-copa-26/small(7).jpg"
+    ],
+    "alt": "Camisa vermelha da seleção da Espanha para a Copa de 2026",
+    "selo": "Novidade",
+    "descricao": "Camisa vermelha da seleção da Espanha para a Copa de 2026. Consulte tamanhos e disponibilidade pelo WhatsApp.",
+    "tamanhos": [
+      "P",
+      "M",
+      "G",
+      "GG"
+    ],
+    "disponivel": true,
+    "destaque": false
+  },
+  {
+    "id": "liverpool-branca-26-27",
+    "nome": "Camisa Liverpool Branca 2026/27",
+    "imagens": [
+      "/img/Liverpool-branca-26-27/small(9).jpg",
+      "/img/Liverpool-branca-26-27/small(6).jpg",
+      "/img/Liverpool-branca-26-27/small(1).jpg",
+      "/img/Liverpool-branca-26-27/small(2).jpg",
+      "/img/Liverpool-branca-26-27/small(3).jpg",
+      "/img/Liverpool-branca-26-27/small(4).jpg",
+      "/img/Liverpool-branca-26-27/small(5).jpg",
+      "/img/Liverpool-branca-26-27/small(7).jpg",
+      "/img/Liverpool-branca-26-27/small(8).jpg",
+      "/img/Liverpool-branca-26-27/small.jpg"
+    ],
+    "alt": "Camisa branca do Liverpool com detalhes vermelhos, modelo 2026/27",
+    "selo": "Novidade",
+    "descricao": "Camisa branca do Liverpool com detalhes vermelhos, modelo 2026/27. Consulte tamanhos e disponibilidade pelo WhatsApp.",
+    "tamanhos": [
+      "P",
+      "M",
+      "G",
+      "GG"
+    ],
+    "disponivel": true,
+    "destaque": false
+  },
+  {
+    "id": "manchester-united-branca-26-27",
+    "nome": "Camisa Manchester United Branca 2026/27",
+    "imagens": [
+      "/img/Manchester United Branca-26-27/small(8).jpg",
+      "/img/Manchester United Branca-26-27/small(6).jpg",
+      "/img/Manchester United Branca-26-27/small(1).jpg",
+      "/img/Manchester United Branca-26-27/small(2).jpg",
+      "/img/Manchester United Branca-26-27/small(3).jpg",
+      "/img/Manchester United Branca-26-27/small(4).jpg",
+      "/img/Manchester United Branca-26-27/small(5).jpg",
+      "/img/Manchester United Branca-26-27/small(7).jpg",
+      "/img/Manchester United Branca-26-27/small.jpg"
+    ],
+    "alt": "Camisa branca do Manchester United com detalhes escuros e vermelhos, modelo 2026/27",
+    "selo": "Novidade",
+    "descricao": "Camisa branca do Manchester United, modelo 2026/27. Consulte tamanhos e disponibilidade pelo WhatsApp.",
+    "tamanhos": [
+      "P",
+      "M",
+      "G",
+      "GG"
+    ],
+    "disponivel": true,
+    "destaque": false
+  },
+  {
+    "id": "manchester-united-vermelha-26-27",
+    "nome": "Camisa Manchester United Vermelha 2026/27",
+    "imagens": [
+      "/img/Manchester United-26-27/small(10).jpg",
+      "/img/Manchester United-26-27/small(9).jpg",
+      "/img/Manchester United-26-27/small(7).jpg",
+      "/img/Manchester United-26-27/small(1).jpg",
+      "/img/Manchester United-26-27/small(2).jpg",
+      "/img/Manchester United-26-27/small(3).jpg",
+      "/img/Manchester United-26-27/small(4).jpg",
+      "/img/Manchester United-26-27/small(5).jpg",
+      "/img/Manchester United-26-27/small(6).jpg",
+      "/img/Manchester United-26-27/small(8).jpg",
+      "/img/Manchester United-26-27/small.jpg"
+    ],
+    "alt": "Camisa vermelha do Manchester United, modelo 2026/27",
+    "selo": "Novidade",
+    "descricao": "Camisa vermelha do Manchester United, modelo 2026/27. Consulte tamanhos e disponibilidade pelo WhatsApp.",
+    "tamanhos": [
+      "P",
+      "M",
+      "G",
+      "GG"
+    ],
+    "disponivel": true,
+    "destaque": false
+  },
+  {
+    "id": "real-madrid-26-27",
+    "nome": "Camisa Real Madrid Branca 2026/27",
+    "imagens": [
+      "/img/RealMadrid-26-27/small.jpg",
+      "/img/RealMadrid-26-27/small(5).jpg",
+      "/img/RealMadrid-26-27/small(1).jpg",
+      "/img/RealMadrid-26-27/small(2).jpg",
+      "/img/RealMadrid-26-27/small(3).jpg",
+      "/img/RealMadrid-26-27/small(4).jpg",
+      "/img/RealMadrid-26-27/small(6).jpg",
+      "/img/RealMadrid-26-27/small(7).jpg",
+      "/img/RealMadrid-26-27/small(8).jpg"
+    ],
+    "alt": "Camisa branca do Real Madrid com detalhes escuros e vinho, modelo 2026/27",
+    "selo": "Novidade",
+    "descricao": "Camisa branca do Real Madrid, modelo 2026/27. Consulte tamanhos e disponibilidade pelo WhatsApp.",
+    "tamanhos": [
+      "P",
+      "M",
+      "G",
+      "GG"
+    ],
+    "disponivel": true,
+    "destaque": false
+  }
+]

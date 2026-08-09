@@ -1,93 +1,127 @@
-# MantoStore — Catálogo de Camisas de Futebol
+# Kratz Club — React + TypeScript + catálogo JSON
 
-Landing page de conversão + catálogo para impressão/PDF com os 9 modelos de
-**Athletico Paranaense, Corinthians, Flamengo e Palmeiras**, usando fotos reais
-de cada peça. Construída com **React 19 + Vite 7 + Tailwind CSS 4**.
+Site da **Kratz Club** para catálogo de camisas de futebol, construído com **React, TypeScript, Vite e Tailwind CSS**.
+
+O projeto mantém o catálogo em JSON, carrossel de fotos em cada camisa e modal ampliado com galeria e detalhes.
+
+## Identidade visual
+
+A identidade foi adaptada para a Kratz Club:
+
+- nome da marca: **Kratz Club**;
+- logo oficial em `public/brand/`;
+- favicon com a logo;
+- header preto;
+- paleta preto, branco, vermelho e tons metálicos;
+- hero com marca d'água da logo;
+- textos e mensagens de WhatsApp atualizados;
+- metadados/SEO atualizados para Kratz Club.
+
+Arquivos da marca:
+
+```text
+public/brand/kratz-club-logo.png
+public/brand/kratz-club-logo-original.png
+public/brand/kratz-club-icon-192.png
+public/brand/kratz-club-favicon.png
+```
 
 ## Como rodar
 
-```
+```bash
 npm install
-npm run dev      # desenvolvimento em http://localhost:5173
-npm run build    # build de produção em dist/
-npm run preview  # serve a build localmente
-npm run images   # (re)gera as imagens WebP/JPEG a partir de source-assets/
-npm run pdf      # build + gera dist/catalogo-camisas.pdf via Playwright
+npm run dev
 ```
 
-## Configuração obrigatória
+Validações:
 
-Em [src/config.js](src/config.js):
-
-```js
-export const WHATSAPP_NUMBER = "55SEUNUMEROAQUI"; // ex.: "5511999998888"
-export const INSTAGRAM_URL = "https://instagram.com/";
-export const INSTAGRAM_HANDLE = "@mantostore";
+```bash
+npm run typecheck
+npm run build
 ```
 
-Todos os CTAs (menu, hero, cards, modal, CTA final, rodapé e botão flutuante)
-usam esse número, cada um com mensagem personalizada por produto.
-Depois de configurar, rode `npm run pdf` de novo para o catálogo sair com o
-número correto.
+## Configuração da loja
 
-## Produtos e imagens
+Edite:
 
-- **Fonte única de dados:** [src/data/products.js](src/data/products.js) — os 9
-  produtos com slug, nome, time, nome institucional, ano, cor, galeria, alt e
-  mensagem de WhatsApp. Landing e catálogo PDF consomem a mesma estrutura.
-- **Originais:** `source-assets/{pasta-do-zip}/` (não são publicados).
-- **Otimizadas:** `public/img/produtos/{slug}/` geradas por
-  [scripts/process-images.mjs](scripts/process-images.mjs):
-  - `principal.webp`, `01.webp`, `02.webp`… — cards, ~800px
-  - `*-lg.webp` — galeria ampliada, ~1600px
-  - `*-cat.jpg` / `*-thumb.jpg` — variantes JPEG do catálogo impresso
-    (JPEG é embutido no PDF sem re-encode, mantendo o arquivo leve)
-- As dimensões de cada imagem ficam em `src/data/gallery.gen.json`
-  (gerado — não edite à mão).
-
-Para adicionar um produto: coloque a pasta de fotos em `source-assets/`,
-registre-a em `PRODUCTS` no `scripts/process-images.mjs` e em
-`src/data/products.js`, e rode `npm run images`.
-
-## Catálogo em PDF
-
-- Visualização para impressão: **/catalogo** (A4 vertical, capa + produtos
-  agrupados por time, 2 por página, rodapé com paginação).
-- `npm run pdf` gera `dist/catalogo-camisas.pdf` e copia para
-  `public/catalogo-camisas.pdf` — é esse arquivo que o botão
-  “Baixar catálogo em PDF” da landing baixa.
-- Em desenvolvimento, se o PDF ainda não existir, o botão abre a versão
-  para impressão (/catalogo).
-
-## Estrutura
-
+```text
+src/config.ts
 ```
-index.html                        — casca HTML, SEO, preload do hero
-scripts/
-  process-images.mjs              — pipeline de imagens (sharp)
-  generate-catalog-pdf.mjs        — geração do PDF (Playwright)
-  verify.mjs                      — verificação automatizada (screenshots, filtros, modal)
+
+Lá você pode alterar:
+
+- número do WhatsApp;
+- URL do Instagram;
+- nome e tagline da marca;
+- mensagem padrão de atendimento;
+- caminhos dos arquivos da logo.
+
+## Catálogo
+
+As camisas continuam em:
+
+```text
+src/data/camisas.json
+```
+
+Cada objeto cria automaticamente um card no catálogo. O campo `imagens` recebe todas as fotos usadas no carrossel e no modal:
+
+```json
+{
+  "id": "camisa-azul-2026",
+  "nome": "Camisa Azul 2026",
+  "imagens": [
+    "/img/camisa-azul-2026/01.webp",
+    "/img/camisa-azul-2026/02.webp",
+    "/img/camisa-azul-2026/03.webp"
+  ],
+  "alt": "Camisa azul de futebol modelo 2026",
+  "selo": "Novidade",
+  "descricao": "Modelo disponível em tamanhos selecionados.",
+  "tamanhos": ["P", "M", "G", "GG"],
+  "detalhes": [
+    "Acabamento visível nas fotos reais",
+    "Consulte personalização e disponibilidade pelo WhatsApp"
+  ],
+  "disponivel": true,
+  "destaque": false
+}
+```
+
+## Carrossel + modal
+
+Cada camisa possui:
+
+- navegação por setas;
+- swipe no celular;
+- contador;
+- clique/toque para ampliar;
+- modal com foto grande;
+- miniaturas;
+- navegação por teclado;
+- `ESC` para fechar;
+- detalhes e tamanhos vindos do JSON;
+- botão de consulta pelo WhatsApp.
+
+O painel lateral do modal mantém o efeito inspirado no **Spotlight Card do React Bits**.
+
+## Estrutura principal
+
+```text
 src/
-  config.js                       — WhatsApp, nome da loja, Instagram (EDITE AQUI)
-  data/products.js                — fonte única dos 9 produtos
-  data/gallery.gen.json           — dimensões das imagens (gerado)
+  config.ts
+  data/camisas.json
+  types/camisa.ts
+  utils/camisas.ts
   components/
-    Hero, TrustBar, Products, TeamFilter, ProductCard,
-    ProductGalleryModal (lazy), Benefits, Steps, CtaFinal, Faq,
-    Header, Footer, WhatsFloat, SeoJsonLd,
-    CatalogPage (lazy) + CatalogProduct + catalog.css
-source-assets/                    — fotos originais dos ZIPs (não publicadas)
-public/img/produtos/{slug}/       — imagens otimizadas
-versao-html-estatica/             — versão antiga em HTML puro (pode apagar)
+    Logo.tsx
+    Header.tsx
+    Hero.tsx
+    ImageCarousel.tsx
+    ProductImageModal.tsx
+    SpotlightCard.tsx
+    Products.tsx
+public/
+  brand/
+  img/
 ```
-
-## Publicação
-
-`npm run build && npm run pdf` e hospede a pasta `dist/` (Vercel, Netlify,
-Cloudflare Pages etc.). O PDF já sai dentro de `dist/`.
-
-## Aviso de conteúdo
-
-As marcas, escudos e nomes de clubes pertencem aos seus respectivos
-proprietários. A página não exibe preços, estoque, tamanhos ou alegações de
-licenciamento — tudo é tratado como “sob consulta” no atendimento.
